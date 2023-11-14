@@ -51,10 +51,10 @@ Additionally, **sample metadata** is strongly recommended but not required for t
 
 A module API has four required endpoints
 
-- [`/studies/searchMetadata`](Modules/Creating-a-new-module-API/studies) : Returns study results matching the search from the front end
-- [`/data/download`](Modules/Creating-a-new-module-API/data) : Returns a FileResponse containing the selected studies
-- [`/admin/inputs`](Modules/Creating-a-new-module-API/admin#admininputs-get) : Returns a list of JSON objects defining one or more inputs for the front end
-- [`/admin/dataStructure`](Modules/Creating-a-new-module-API/admin#admindatastructure-get) : Returns a JSON object describing the module data structure. Required only to use the module with the `respireAdmin` R package
+- `/studies/searchMetadata` : Returns study results matching the search from the front end
+- `/data/download` : Returns a FileResponse containing the selected studies
+- `/admin/inputs` : Returns a list of JSON objects defining one or more inputs for the front end
+- `/admin/dataStructure` : Returns a JSON object describing the module data structure. Required only to use the module with the `respireAdmin` R package
 
 Additional end points, such as to provide lists of options for dropdown menus or other desired administrative functions, can be added as necessary and desired.
 
