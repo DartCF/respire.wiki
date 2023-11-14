@@ -17,7 +17,8 @@ In practice, while these data are publicly available, there are many barriers to
 - The data is often stored in file formats that are difficult to process
 - Researchers outside of a handful of high-priority conditions such as cancer, heart disease, and diabetes may struggle to identify studies relevant to their research given the volume of data related to the aforementioned conditions
 
-![RESPIRE_Problem.drawio](uploads/803469b14e43fb15256131cbf8b09516/RESPIRE_Problem.drawio.png)
+![RESPIRE Problem drawio](https://github.com/DartCF/respire/assets/33400922/05839e51-0a20-4197-b3ea-ed925734de27)
+
 
 RESPIRE packages domain-specific, fully standardized, easy-to-use data behind a standard search and download interface with the **goal of promoting data reuse**.
 
@@ -50,4 +51,4 @@ The core RESPIRE system is intended to allow researchers to focus on developing 
 Documentation on creating a data module is available in the [Modules](Modules) section of the Wiki. Further discussion of the RESPIRE core is available in the [Core](Core) section.
 
 ### RESPIRE System Overview
-![RESPIRE_CONTEXT_DIAGRAM](uploads/911788ca44001872f5e01af9a0efc36b/RESPIRE_CONTEXT_DIAGRAM.jpg)
+![RESPIRE CONTEXT DIAGRAM](https://github.com/DartCF/respire/assets/33400922/b631be1e-9c30-4258-ab3e-49b74013deaf)
