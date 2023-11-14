@@ -4,7 +4,7 @@ Modules extend the functionality of the RESPIRE core by providing access to new 
 
 A module consists of:
 
-### Data and Metadata
+## Data and Metadata
 
 The goal of a module is to give end users (researchers) access to data. The module developer will source data from one of the many publicly available repositories and may, if necessary, process that data for consumption. They will also retrieve metadata that describes that data as well as the studies the data originates from.
 
@@ -13,7 +13,7 @@ Required Data
 * Study Metadata: This is information about the studies where the data was collected, such as the institution where the study was conducted, the number of samples associated with the study, the type of data collected in the study, the organism the data originated from, etc. **RESPIRE core searches are conducted against study metadata**.
 * Data: The actual data from the collected samples.
 
-### Module API
+## Module API
 
 Its purpose is to:
 
