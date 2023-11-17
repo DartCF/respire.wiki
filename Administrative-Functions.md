@@ -5,7 +5,7 @@ RESPIRE Modules will require periodic maintenance on their underlying data and m
 * Updating existing data or metadata
 * Registering a new module with an existing RESPIRE core instance
 
-The `respireAdmin` R package is intended serve as an interface for these routine maintenance tasks. 
+The `respireAdmin` R package is intended serve as an interface for these routine maintenance tasks. The package is [available on GitHub](https://github.com/DartCF/respireAdmin/tree/main).
 
 **`respireAdmin` does not source data or metadata for you.** Data exists in a huge variety of locations and formats and human expertise is required to identify data of interest and collate it for consumption. 
 
